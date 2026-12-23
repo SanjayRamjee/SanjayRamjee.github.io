@@ -3,292 +3,227 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sanjay Ramjee · AI Student</title>
-  <meta name="description" content="Sanjay Ramjee — Master of Artificial Intelligence student at the University of Georgia. Multi-agent systems, evolutionary optimization, and data engineering." />
+  <title>Sanjay Ramjee</title>
+  <meta name="description" content="Sanjay Ramjee: Master of Artificial Intelligence student at the University of Georgia, B.S. in Computer Science. Evolutionary computing, ETL pipelines, multi-agent systems and web apps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230a1428'/><polygon points='4,24 12,10 17,18 21,13 28,24' fill='%232b3f72'/><circle cx='23' cy='8' r='3.5' fill='%23f1e9cc'/></svg>" />
 </head>
 <body>
-  <!-- Background layers -->
-  <div class="sky" aria-hidden="true">
-    <div class="aurora a1"></div>
-    <div class="aurora a2"></div>
-    <div class="aurora a3"></div>
-    <div class="stars"></div>
-  </div>
   <canvas id="snow" aria-hidden="true"></canvas>
 
-  <!-- Nav -->
   <header class="nav">
-    <a href="#top" class="brand"><span class="flake">❄</span> sanjay<span class="dim">.ramjee</span></a>
+    <a href="#top" class="brand">Sanjay Ramjee</a>
     <nav>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- Hero -->
     <section class="hero">
+      <img class="scene" src="scene.svg" alt="" aria-hidden="true" />
       <div class="hero-inner">
-        <p class="eyebrow mono">// M.S. Artificial Intelligence · University of Georgia</p>
         <h1>Sanjay Ramjee</h1>
-        <p class="tagline">
-          I build <span class="typed" id="typed">intelligent agents</span><span class="caret">|</span>
+        <p class="hero-sub">
+          Master of Artificial Intelligence student at the University of Georgia.<br />
+          B.S. in Computer Science, UGA, 2026.
         </p>
-        <p class="lede">
-          AI graduate student who likes problems with uncertainty in them: agents that reason
-          with partial information, optimizers that search large design spaces, and data pipelines
-          that city departments use to make decisions.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn primary">View projects</a>
-          <a href="mailto:sanjayramjee7r@gmail.com" class="btn ghost">Get in touch</a>
-        </div>
-        <ul class="hero-links">
-          <li><a href="https://github.com/SanjayRamjee" target="_blank" rel="noopener">GitHub ↗</a></li>
-          <li><a href="https://linkedin.com/in/sanjay-ramjee7r3" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <ul class="hero-list">
+          <li>Evolutionary computing for real-world optimization problems</li>
+          <li>ETL pipelines for Fulton County Government</li>
+          <li>A multi-agent Wumpus World game</li>
+          <li>Full-stack web apps</li>
         </ul>
+        <div class="hero-cta">
+          <a href="#projects" class="btn solid">See my projects</a>
+          <a href="mailto:sanjayramjee7r@gmail.com" class="btn outline">Email me</a>
+        </div>
+        <p class="hero-links">
+          <a href="https://github.com/SanjayRamjee" target="_blank" rel="noopener">GitHub</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://linkedin.com/in/sanjay-ramjee7r3" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
       </div>
-      <svg class="mountains" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
-        <path class="m-back" d="M0 230 L120 150 L210 200 L330 90 L450 190 L560 120 L690 210 L820 100 L940 180 L1060 110 L1180 200 L1300 130 L1440 190 L1440 320 L0 320 Z"/>
-        <path class="m-snow" d="M330 90 L300 118 L318 112 L332 124 L346 110 L362 118 Z M820 100 L790 128 L808 122 L822 134 L838 120 L852 128 Z M1060 110 L1034 134 L1050 128 L1062 138 L1076 126 L1088 132 Z"/>
-        <path class="m-front" d="M0 270 L90 220 L180 255 L300 200 L420 260 L540 215 L660 265 L780 210 L900 250 L1020 205 L1140 255 L1260 215 L1440 260 L1440 320 L0 320 Z"/>
-      </svg>
-      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
     </section>
 
     <!-- About -->
     <section id="about" class="section">
-      <div class="section-head">
-        <span class="mono num">01</span>
-        <h2>About</h2>
-      </div>
+      <h2>About</h2>
       <div class="about-grid">
-        <div class="card glass about-text reveal">
+        <div class="about-text reveal">
           <p>
-            I'm finishing my <strong>B.S. in Computer Science</strong> at the University of Georgia
-            (May 2026) and continuing into the <strong>Master of Artificial Intelligence</strong> program
-            (expected May 2028).
+            I graduated from the University of Georgia with a B.S. in Computer Science in May 2026,
+            and I'm now in UGA's Master of Artificial Intelligence program.
           </p>
           <p>
-            Most of my coursework and projects are about how a system should decide what to do: multi-agent
-            reasoning in partially observable worlds, multi-objective evolutionary algorithms, and
-            forecasting public metrics from real government data.
+            Since November 2024 I've been a Data and Policy Intern at Fulton County Government,
+            where I build ETL pipelines in R and work with SQL to support county departments and their
+            dashboards.
           </p>
           <p>
-            Since Nov. 2024 I've been a <strong>Data &amp; Policy Intern at Fulton County Government</strong>,
-            where I build ETL pipelines and dashboards that county departments use.
+            My recent projects include using evolutionary algorithms to lay out a wind farm, a
+            Wumpus World game with three autonomous agents, and a traffic and route-planning web app.
           </p>
         </div>
-        <div class="stats">
-          <div class="stat glass reveal"><span class="stat-num">2</span><span class="stat-label">UGA degrees<br/>B.S. CS → M.S. AI</span></div>
-          <div class="stat glass reveal"><span class="stat-num">50+</span><span class="stat-label">public metrics<br/>forecast at Fulton County</span></div>
-          <div class="stat glass reveal"><span class="stat-num">3</span><span class="stat-label">autonomous agents<br/>in a shared world</span></div>
-          <div class="stat glass reveal"><span class="stat-num">100</span><span class="stat-label">seeded runs<br/>NSGA-II vs NSGA-III</span></div>
+        <div class="edu reveal">
+          <div class="edu-item">
+            <p class="when">Expected May 2028</p>
+            <h3>Master of Artificial Intelligence</h3>
+            <p class="org">University of Georgia, Athens, GA</p>
+          </div>
+          <div class="edu-item">
+            <p class="when">Graduated May 2026</p>
+            <h3>B.S. in Computer Science</h3>
+            <p class="org">University of Georgia, Athens, GA</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Projects -->
     <section id="projects" class="section">
-      <div class="section-head">
-        <span class="mono num">02</span>
-        <h2>Technical Projects</h2>
-      </div>
+      <h2>Projects</h2>
 
-      <!-- Project 1 -->
-      <article class="project glass reveal">
-        <div class="project-visual windfarm" aria-hidden="true">
-          <svg viewBox="0 0 200 200">
-            <rect x="10" y="10" width="180" height="180" rx="10" class="vf-bound"/>
-            <g class="turbines"></g>
-          </svg>
-          <span class="visual-caption mono">16 turbines · IEA37 site</span>
-        </div>
+      <article class="project reveal">
+        <figure class="project-visual">
+          <svg id="windfarm" viewBox="0 0 200 200" role="img" aria-label="Wind farm layout: 16 turbines in a circular site, cabled to a central substation"></svg>
+          <figcaption>NSGA-III, max-AEP layout (380.9 GWh)</figcaption>
+        </figure>
         <div class="project-body">
-          <div class="project-meta mono">Oct – Dec 2026 · Evolutionary Optimization</div>
+          <p class="meta">Oct.–Dec. 2026 · Python, PyWake, pymoo</p>
           <h3>MOEA Optimization of a Wind Farm</h3>
           <p>
-            Set up the placement of 16 turbines on the IEA37 benchmark site as a constrained optimization
-            problem (site boundary, minimum spacing) and maximized annual energy production with
-            PyWake wake simulations.
+            I set up the placement of 16 wind turbines on the IEA37 benchmark site as a constrained
+            optimization problem, using the site boundary and a minimum spacing between turbines, and used
+            PyWake wake simulations to maximize annual energy production (AEP).
           </p>
           <ul class="bullets">
-            <li>Ran controlled experiments on crossover distribution index and population size under a fixed 5,000-evaluation budget. A lower index gave the highest mean AEP and the lowest variance across seeds.</li>
-            <li>Compared NSGA-II and NSGA-III on the two-objective problem (AEP vs. installation cost) with tuned hyperparameters and 50 seeds per algorithm.</li>
-            <li>Found no statistically significant difference in hypervolume, and NSGA-III ran about 34% slower.</li>
+            <li>Ran controlled experiments on the crossover distribution index and population size under a fixed budget of 5,000 evaluations. A lower index gave the highest mean AEP and the lowest variance across seeds.</li>
+            <li>Compared NSGA-II and NSGA-III on the two-objective problem (AEP vs. installation cost), with tuned hyperparameters and 50 seeds per algorithm.</li>
+            <li>Found no statistically significant difference in hypervolume between the two; NSGA-III was about 34% slower.</li>
           </ul>
-          <div class="metrics">
-            <div><span class="m-val">382.6</span><span class="m-unit">GWh mean AEP</span></div>
-            <div><span class="m-val">p = 0.69</span><span class="m-unit">Mann-Whitney U</span></div>
-            <div><span class="m-val">~34%</span><span class="m-unit">NSGA-III slowdown</span></div>
-          </div>
-          <div class="tags"><span>Python</span><span>PyWake</span><span>pymoo</span><span>NSGA-II / III</span><span>Statistical testing</span></div>
+          <dl class="figures">
+            <div><dt>Highest mean AEP</dt><dd>382.6 GWh</dd></div>
+            <div><dt>Mann-Whitney, hypervolume</dt><dd>p = 0.69</dd></div>
+            <div><dt>NSGA-III runtime</dt><dd>~34% slower</dd></div>
+          </dl>
         </div>
       </article>
 
-      <!-- Project 2 -->
-      <article class="project glass reveal reverse">
-        <div class="project-visual wumpus" aria-hidden="true">
-          <div class="grid" id="wumpus-grid"></div>
-          <span class="visual-caption mono">partially observable · 3 agents</span>
-        </div>
+      <article class="project reveal">
+        <figure class="project-visual">
+          <svg id="wumpus" viewBox="0 0 240 240" role="img" aria-label="A 6 by 6 dungeon grid: three agents explore, goblins and a large monster appear as they are sensed"></svg>
+          <figcaption>Three agents explore; hazards appear once sensed</figcaption>
+        </figure>
         <div class="project-body">
-          <div class="project-meta mono">Nov – Dec 2026 · Multi-Agent Systems</div>
+          <p class="meta">Nov.–Dec. 2026 · Python</p>
           <h3>Multi-Agent Wumpus World</h3>
           <p>
-            A three-agent Wumpus World in Python. Each agent perceives hazards and picks actions in a
-            partially observable dungeon, so it has to reason about cells it hasn't seen.
+            A Wumpus World game in Python with three autonomous agents that perceive hazards and choose
+            actions in a partially observable environment.
           </p>
           <ul class="bullets">
-            <li>Implemented logical inference over percepts (breezes, stenches) to classify cells as safe or dangerous and update each agent's knowledge base.</li>
-            <li>Planned routes through the dungeon from the inferred safe frontier.</li>
-            <li>Designed decision strategies that weigh exploration, survival and goal completion under uncertainty and competing risks.</li>
+            <li>Implemented logical reasoning over percepts to infer safe and dangerous cells, update each agent's knowledge, and plan routes through the dungeon.</li>
+            <li>Designed decision-making strategies that balance exploration, survival and goal completion while accounting for uncertainty and competing risks.</li>
           </ul>
-          <div class="tags"><span>Python</span><span>Knowledge representation</span><span>Logical inference</span><span>Path planning</span><span>Agents</span></div>
         </div>
       </article>
 
-      <!-- Project 3 -->
-      <article class="project glass reveal">
-        <div class="project-visual traffic" aria-hidden="true">
-          <svg viewBox="0 0 200 200">
-            <path class="road" d="M20 170 C 60 160, 60 100, 100 100 S 150 40, 180 30"/>
-            <path class="route" d="M20 170 C 60 160, 60 100, 100 100 S 150 40, 180 30"/>
-            <circle cx="20" cy="170" r="6" class="pin"/>
-            <circle cx="100" cy="100" r="5" class="stop"/>
-            <circle cx="180" cy="30" r="6" class="pin"/>
+      <article class="project reveal">
+        <figure class="project-visual">
+          <svg viewBox="0 0 200 200" class="traffic" role="img" aria-label="A route drawn between two points with a bus stop along the way">
+            <path class="road" d="M24 168 C 64 158, 60 100, 100 100 S 146 42, 176 32"/>
+            <path class="route" d="M24 168 C 64 158, 60 100, 100 100 S 146 42, 176 32"/>
+            <circle cx="24" cy="168" r="6" class="pin"/>
+            <rect x="94" y="94" width="12" height="12" rx="2" class="stop"/>
+            <circle cx="176" cy="32" r="6" class="pin"/>
           </svg>
-          <span class="visual-caption mono">real-time routing · transit + car</span>
-        </div>
+          <figcaption>Transit and driving routes, with travel times</figcaption>
+        </figure>
         <div class="project-body">
-          <div class="project-meta mono">Mar – May 2026 · Full-Stack · Team Lead</div>
+          <p class="meta">Mar.–May 2026 · React, Tailwind CSS, MongoDB, Postman</p>
           <h3>UGA Traffic App</h3>
           <p>
-            Led a team of 4 to build a React app that uses the Google Maps and PassioGo APIs to show
-            real-time traffic and plan routes around campus.
+            Led a team of four building a React app that uses the Google Maps and PassioGo APIs to give
+            users real-time traffic data and route planning.
           </p>
           <ul class="bullets">
-            <li>Built route calculations that show which bus stop to walk to for transit, or which roads to take by car, with estimated travel time.</li>
-            <li>Added account-linked favorite routes, stored encrypted in MongoDB, with the CRUD endpoints tested in Postman.</li>
+            <li>Built route calculations that show which bus stop to go to when taking transit, or which road to take when driving, along with the approximate travel time.</li>
+            <li>Let users save preset routes to a favorites tab linked to their account. The data is encrypted and stored in MongoDB, and the CRUD operations were tested with Postman.</li>
           </ul>
-          <div class="tags"><span>React</span><span>Tailwind CSS</span><span>MongoDB</span><span>Google Maps API</span><span>Postman</span></div>
         </div>
       </article>
     </section>
 
     <!-- Experience -->
     <section id="experience" class="section">
-      <div class="section-head">
-        <span class="mono num">03</span>
-        <h2>Experience</h2>
-      </div>
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="card glass">
-            <div class="tl-head">
-              <div>
-                <h3>Data &amp; Policy Intern</h3>
-                <p class="org">Fulton County Government · Atlanta, GA</p>
-              </div>
-              <span class="mono when">Nov 2024 – Present</span>
-            </div>
-            <ul class="bullets">
-              <li>Built ETL pipelines in R with Animal Services to extract and monitor the live population of thousands of animals, supporting operational decisions.</li>
-              <li>Produced anti-money-laundering (AML) data in R with the Finance Department to track each department's budget, expenditures and obligations.</li>
-              <li>Consolidated 50+ performance indicators from internal databases into reusable views, simplifying dashboards and modular data displays.</li>
-              <li>Designed predictive features for the Scrolling Dashboard project with simple moving averages and Microsoft SQL to forecast 50+ public metrics.</li>
-            </ul>
-            <div class="tags"><span>R</span><span>tidyverse</span><span>Microsoft SQL</span><span>ETL</span><span>Forecasting</span></div>
+      <h2>Experience</h2>
+      <div class="job reveal">
+        <div class="job-head">
+          <div>
+            <h3>Data and Policy Intern</h3>
+            <p class="org">Fulton County Government, Atlanta, GA</p>
           </div>
+          <p class="when">Nov. 2024 – Present</p>
         </div>
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="card glass">
-            <div class="tl-head">
-              <div>
-                <h3>Swim Team Secretary</h3>
-                <p class="org">Georgia State University · Atlanta, GA</p>
-              </div>
-              <span class="mono when">Jan 2024 – May 2024</span>
-            </div>
-            <ul class="bullets">
-              <li>Planned travel logistics for interstate competitions, including transportation and lodging.</li>
-              <li>Ran team communications: schedules, announcements and meet updates.</li>
-              <li>Tracked team expenses and the budget for competitions and lodging.</li>
-            </ul>
-          </div>
-        </div>
+        <ul class="bullets">
+          <li>Coordinated with Animal Services to build ETL pipelines in R that extract and monitor live population data for thousands of animals, supporting operational decisions.</li>
+          <li>Worked with the Finance Department to produce anti-money-laundering (AML) data in R that tracks each department's budget, expenditures and obligations.</li>
+          <li>Consolidated 50+ performance indicators from internal databases into reusable views, streamlining dashboards and modular data displays.</li>
+          <li>Designed predictive features for the Scrolling Dashboard project using simple moving averages and Microsoft SQL to forecast 50+ public metrics.</li>
+        </ul>
       </div>
-
-      <div class="edu reveal">
-        <div class="card glass edu-card">
-          <span class="mono when">Expected May 2028</span>
-          <h3>Master of Artificial Intelligence</h3>
-          <p class="org">University of Georgia · Athens, GA</p>
+      <div class="job reveal">
+        <div class="job-head">
+          <div>
+            <h3>Swim Team Secretary</h3>
+            <p class="org">Georgia State University, Atlanta, GA</p>
+          </div>
+          <p class="when">Jan. 2024 – May 2024</p>
         </div>
-        <div class="card glass edu-card">
-          <span class="mono when">May 2026</span>
-          <h3>B.S. Computer Science</h3>
-          <p class="org">University of Georgia · Athens, GA</p>
-        </div>
+        <ul class="bullets">
+          <li>Helped plan travel logistics for interstate competitions, including transportation and accommodation.</li>
+          <li>Managed team communications: schedules, announcements and meet updates.</li>
+          <li>Tracked team expenses and the budget for competitions and accommodation.</li>
+        </ul>
       </div>
     </section>
 
     <!-- Skills -->
     <section id="skills" class="section">
-      <div class="section-head">
-        <span class="mono num">04</span>
-        <h2>Skills</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="card glass reveal">
-          <h4 class="mono">AI / ML</h4>
-          <div class="chips"><span>Multi-agent systems</span><span>Evolutionary algorithms</span><span>Multi-objective optimization</span><span>Logical inference</span><span>Forecasting</span><span>Experiment design</span></div>
-        </div>
-        <div class="card glass reveal">
-          <h4 class="mono">Languages</h4>
-          <div class="chips"><span>Python</span><span>R</span><span>Java</span><span>JavaScript</span><span>SQL (MS SQL)</span><span>HTML / CSS</span></div>
-        </div>
-        <div class="card glass reveal">
-          <h4 class="mono">Libraries &amp; Frameworks</h4>
-          <div class="chips"><span>pandas</span><span>pymoo</span><span>PyWake</span><span>tidyverse</span><span>React</span><span>Tailwind</span><span>Playwright</span><span>Selenium</span><span>readxl</span></div>
-        </div>
-        <div class="card glass reveal">
-          <h4 class="mono">Tools</h4>
-          <div class="chips"><span>Git</span><span>Docker</span><span>MongoDB</span><span>Postman</span><span>Azure Data Studio</span><span>VS Code</span><span>PyCharm</span><span>IntelliJ</span></div>
-        </div>
-      </div>
+      <h2>Skills</h2>
+      <dl class="skills reveal">
+        <div><dt>Languages</dt><dd>Python, R, Java, React, JavaScript, HTML, CSS, SQL (Microsoft SQL)</dd></div>
+        <div><dt>Developer tools</dt><dd>Git, Docker, MongoDB, Postman, Azure Data Studio, VS Code, PyCharm, IntelliJ, WebStorm</dd></div>
+        <div><dt>Libraries</dt><dd>Playwright, Selenium, tidyverse, rfulco, pandas, readxl</dd></div>
+        <div><dt>Also used in projects</dt><dd>PyWake, pymoo, Tailwind CSS, Google Maps API, PassioGo API</dd></div>
+      </dl>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section contact">
-      <div class="card glass contact-card reveal">
-        <p class="mono eyebrow">// open to AI / ML &amp; data internships</p>
-        <h2>Let's build something.</h2>
-        <p class="lede">I'm looking for roles in machine learning, AI research and data engineering. The quickest way to reach me is email.</p>
-        <div class="hero-cta center">
-          <a href="mailto:sanjayramjee7r@gmail.com" class="btn primary">sanjayramjee7r@gmail.com</a>
-        </div>
-        <ul class="hero-links center">
-          <li><a href="https://github.com/SanjayRamjee" target="_blank" rel="noopener">GitHub ↗</a></li>
-          <li><a href="https://linkedin.com/in/sanjay-ramjee7r3" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-        </ul>
-      </div>
+    <section id="contact" class="section contact reveal">
+      <h2>Get in touch</h2>
+      <p>Email is the best way to reach me.</p>
+      <p class="contact-links">
+        <a href="mailto:sanjayramjee7r@gmail.com" class="btn solid">sanjayramjee7r@gmail.com</a>
+      </p>
+      <p class="hero-links">
+        <a href="https://github.com/SanjayRamjee" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://linkedin.com/in/sanjay-ramjee7r3" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
     </section>
   </main>
 
-  <footer class="footer mono">
+  <footer class="footer">
     <span>© <span id="year"></span> Sanjay Ramjee</span>
-    <button id="snow-toggle" class="snow-toggle" aria-pressed="true">❄ snow: on</button>
+    <button id="snow-toggle" class="snow-toggle" aria-pressed="true">Snow: on</button>
   </footer>
 
   <script src="script.js"></script>
